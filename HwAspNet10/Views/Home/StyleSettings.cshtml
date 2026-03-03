@@ -3,7 +3,7 @@
 <form action="StyleSettings" method="post">
     <div class="form-group mb-3">
         <label for="themeSelect">Выберите тему сайта:</label>
-        <select id="themeSelect" name="selectedTheme" class="form-select">
+        <select id="themeSelect" name="selectedTheme" class="form-select w-auto">
             @foreach (string theme in Model.AllThemes)
             {
                 if (theme == Model.CurrentTheme)
