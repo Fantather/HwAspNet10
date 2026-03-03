@@ -1,0 +1,21 @@
+﻿@model StyleSettingsViewModel
+
+<form action="StyleSettings" method="post">
+    <div class="form-group mb-3">
+        <label for="themeSelect">Выберите тему сайта:</label>
+        <select id="themeSelect" name="selectedTheme" class="form-select">
+            @foreach (string theme in Model.AllThemes)
+            {
+                if (theme == Model.CurrentTheme)
+                {
+                    <option value="@theme" selected>@theme</option>
+                }
+                else
+                {
+                    <option value="@theme">@theme</option>
+                }
+            }
+        </select>
+    </div>
+    <button type="submit" class="btn btn-primary mt-3">Сохранить изменения</button>
+</form>

@@ -1,0 +1,42 @@
+﻿@model IEnumerable<HwAspNet10.Models.News>
+
+@{
+    ViewData["Title"] = "Новости";
+}
+
+<h1>Новости</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+    <a asp-action="StyleSettings">Настроить стили</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Title)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Text)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Author)
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Title)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Text)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Author)
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
